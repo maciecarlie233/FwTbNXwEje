@@ -1,0 +1,28 @@
+import random
+
+# Generate a random list of numbers
+numbers = [random.randint(1, 100) for i in range(10)]
+
+# Sort the list in descending order
+numbers.sort(reverse=True)
+
+# Print the sorted list
+print(numbers)
+
+# Calculate the sum of the numbers in the list
+total = sum(numbers)
+
+# Print the total sum
+print(total)
+
+# Generate a random number
+random_number = random.randint(1, 100)
+
+# Print the random number
+print(random_number)
+
+# Check if the random number is in the list
+if random_number in numbers:
+    print("Random number is in the list")
+else:
+    print("Random number is not in the list")
